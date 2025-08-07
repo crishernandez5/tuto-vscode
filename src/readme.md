@@ -1,0 +1,3 @@
+La historia gira en torno a Eren Jaeger, quien vive en un mundo ficticio donde la humanidad está al borde de la extinción a causa de unas criaturas humanoides llamadas «titanes», lo que obliga a los supervivientes a refugiarse en tres enormes murallas para protegerse.
+Eren, quien pierde a su madre a manos de los titanes, decide junto con sus amigos de la infancia unirse al ejército, con el objetivo de vengarse y destruir a dichos monstruos.
+Más adelante, descubre que posee la habilidad de transformarse en un titán con características especiales, lo que desencadenará toda una serie de acontecimientos que tendrán repercusión tanto en Eren como en quienes lo rodean.
